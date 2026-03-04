@@ -1,0 +1,86 @@
+/* Centered layout for Jollibee ordering site */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #fff8f0;
+}
+
+header {
+    background-color: #ff0000;
+    padding: 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header img.logo {
+    width: 150px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin: 0;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.menu, .discount, .totals {
+    margin: 20px auto;
+    width: 80%;
+    max-width: 500px;
+    text-align: center; /* Center menu content */
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+.menu-item span {
+    flex: 1;
+}
+
+.menu-item input {
+    width: 60px;
+    padding: 5px;
+    font-size: 1rem;
+    text-align: center;
+}
+
+button {
+    background-color: #ff6600;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #e65c00;
+}
+
+.totals p {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 5px 0;
+}
